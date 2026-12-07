@@ -1,28 +1,67 @@
 [
   {
-    "badge": "🤖 AI",
+    "badge": "📰 Новости",
     "t": {
-      "ru": "IT-афиша недели, 14-20 сентября: AWS Cloud & AI Day, Baku ID и Science Tech 2026 - the-tech.media",
-      "uz": "IT-афиша недели, 14-20 сентября: AWS Cloud & AI Day, Baku ID и Science Tech 2026 - the-tech.media",
-      "en": "IT-афиша недели, 14-20 сентября: AWS Cloud & AI Day, Baku ID и Science Tech 2026 - the-tech.media"
+      "ru": "Топ-5 учебных центров Ташкента, где можно освоить востребованную IT-профессию - the-tech.media",
+      "uz": "Топ-5 учебных центров Ташкента, где можно освоить востребованную IT-профессию - the-tech.media",
+      "en": "Топ-5 учебных центров Ташкента, где можно освоить востребованную IT-профессию - the-tech.media"
     },
     "b": {
-      "ru": "IT-афиша недели, 14-20 сентября: AWS Cloud & AI Day, Baku ID и Science Tech 2026 the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirwFBVV95cUxOcERyRWpoZ3AzUzJ3aDF1M3B0dFR5bndjNWJuMGJJajl5VWxWbUZHTXk3bmk2dWtxWDh6WmRBS2dYMUNLdVA1bWExQXNKMGhCMVdPMjlTVTVFUUU2S0pDUXkzc1o3dERZd2IyU1FYdXpPVzBGVWFfTTJZQjI4enJQdGpVU2p0T2NKdVZ5TC1rVEVzSm90UnpqZmZDV0lXTGg4OWV3RUE2VjI5eTd2UURR?oc=5",
-      "uz": "IT-афиша недели, 14-20 сентября: AWS Cloud & AI Day, Baku ID и Science Tech 2026 the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirwFBVV95cUxOcERyRWpoZ3AzUzJ3aDF1M3B0dFR5bndjNWJuMGJJajl5VWxWbUZHTXk3bmk2dWtxWDh6WmRBS2dYMUNLdVA1bWExQXNKMGhCMVdPMjlTVTVFUUU2S0pDUXkzc1o3dERZd2IyU1FYdXpPVzBGVWFfTTJZQjI4enJQdGpVU2p0T2NKdVZ5TC1rVEVzSm90UnpqZmZDV0lXTGg4OWV3RUE2VjI5eTd2UURR?oc=5",
-      "en": "IT-афиша недели, 14-20 сентября: AWS Cloud & AI Day, Baku ID и Science Tech 2026 the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirwFBVV95cUxOcERyRWpoZ3AzUzJ3aDF1M3B0dFR5bndjNWJuMGJJajl5VWxWbUZHTXk3bmk2dWtxWDh6WmRBS2dYMUNLdVA1bWExQXNKMGhCMVdPMjlTVTVFUUU2S0pDUXkzc1o3dERZd2IyU1FYdXpPVzBGVWFfTTJZQjI4enJQdGpVU2p0T2NKdVZ5TC1rVEVzSm90UnpqZmZDV0lXTGg4OWV3RUE2VjI5eTd2UURR?oc=5"
+      "ru": "Топ-5 учебных центров Ташкента, где можно освоить востребованную IT-профессию the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiswFBVV95cUxQalFhN01SOVlrR1pad3pSbGdUNnkzelNiM3cyUkNoYkRJS3pxM0lhREhZUzhnLTRibVVDR2JBSEdYSllMN21JaXNrMGdndE1idU1ZNnVid0xiWndMWEx4aFMzUmZkQTJVel9MbGl2OGRvbWZYM2p3b2RRLV9GeXd0SjRHNU1rYnVtV1E1akhQb3A0NXR1bldURndIM0Z0R3lDRVBUdHBsOGsxWUs1N3pIQV9vVQ?oc=5",
+      "uz": "Топ-5 учебных центров Ташкента, где можно освоить востребованную IT-профессию the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiswFBVV95cUxQalFhN01SOVlrR1pad3pSbGdUNnkzelNiM3cyUkNoYkRJS3pxM0lhREhZUzhnLTRibVVDR2JBSEdYSllMN21JaXNrMGdndE1idU1ZNnVid0xiWndMWEx4aFMzUmZkQTJVel9MbGl2OGRvbWZYM2p3b2RRLV9GeXd0SjRHNU1rYnVtV1E1akhQb3A0NXR1bldURndIM0Z0R3lDRVBUdHBsOGsxWUs1N3pIQV9vVQ?oc=5",
+      "en": "Топ-5 учебных центров Ташкента, где можно освоить востребованную IT-профессию the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiswFBVV95cUxQalFhN01SOVlrR1pad3pSbGdUNnkzelNiM3cyUkNoYkRJS3pxM0lhREhZUzhnLTRibVVDR2JBSEdYSllMN21JaXNrMGdndE1idU1ZNnVid0xiWndMWEx4aFMzUmZkQTJVel9MbGl2OGRvbWZYM2p3b2RRLV9GeXd0SjRHNU1rYnVtV1E1akhQb3A0NXR1bldURndIM0Z0R3lDRVBUdHBsOGsxWUs1N3pIQV9vVQ?oc=5"
+    }
+  },
+  {
+    "badge": "🤖 AI",
+    "t": {
+      "ru": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок - the-tech.kz",
+      "uz": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок - the-tech.kz",
+      "en": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок - the-tech.kz"
+    },
+    "b": {
+      "ru": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок the-tech.kz. Подробнее: https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0M2S2J5XzhPMVIyT1JSekllSmxPTWtJWTZqZ0xyanFCRHBzWFVzMzExV3JvZ00ycklmb1M5bE91VnRPRk9tcENBM3BVTEY2ZGlNa0ZHWU1jdW9EMGowamplb3QtMkNXbGZjM1hvdHFUOFdtWTA5bXo1YXpNVlA4cWo4X3FoeThJUDNIUmFGWklOXzBPWk8xTk5DYTFNaDlTYTZnT2Z3RU9aaUlXYU5GRWhlZnV6RVcwMzBTcV9WTTI5cThWRW1kZV9Waw?oc=5",
+      "uz": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок the-tech.kz. Подробнее: https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0M2S2J5XzhPMVIyT1JSekllSmxPTWtJWTZqZ0xyanFCRHBzWFVzMzExV3JvZ00ycklmb1M5bE91VnRPRk9tcENBM3BVTEY2ZGlNa0ZHWU1jdW9EMGowamplb3QtMkNXbGZjM1hvdHFUOFdtWTA5bXo1YXpNVlA4cWo4X3FoeThJUDNIUmFGWklOXzBPWk8xTk5DYTFNaDlTYTZnT2Z3RU9aaUlXYU5GRWhlZnV6RVcwMzBTcV9WTTI5cThWRW1kZV9Waw?oc=5",
+      "en": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок the-tech.kz. Подробнее: https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0M2S2J5XzhPMVIyT1JSekllSmxPTWtJWTZqZ0xyanFCRHBzWFVzMzExV3JvZ00ycklmb1M5bE91VnRPRk9tcENBM3BVTEY2ZGlNa0ZHWU1jdW9EMGowamplb3QtMkNXbGZjM1hvdHFUOFdtWTA5bXo1YXpNVlA4cWo4X3FoeThJUDNIUmFGWklOXzBPWk8xTk5DYTFNaDlTYTZnT2Z3RU9aaUlXYU5GRWhlZnV6RVcwMzBTcV9WTTI5cThWRW1kZV9Waw?oc=5"
     }
   },
   {
     "badge": "📰 Новости",
     "t": {
-      "ru": "Стажировки в IT для студентов и начинающих специалистов в Центральной Азии - the-tech.media",
-      "uz": "Стажировки в IT для студентов и начинающих специалистов в Центральной Азии - the-tech.media",
-      "en": "Стажировки в IT для студентов и начинающих специалистов в Центральной Азии - the-tech.media"
+      "ru": "IT Community Roadshow в Бухаре - Spot.uz",
+      "uz": "IT Community Roadshow в Бухаре - Spot.uz",
+      "en": "IT Community Roadshow в Бухаре - Spot.uz"
     },
     "b": {
-      "ru": "Стажировки в IT для студентов и начинающих специалистов в Центральной Азии the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnBwMm8xRDRiblc1WmR0MGRtSFdYbGJXMDhxaTRzMjhEY2laRTBHUG5XT0hxYVNiZW5kcV9tZEczc0szRjd4bkg1eFlSY1RLZExHOTI1N2wtM1NJNHZZNGNjbElvTDBWVUZtQjZSQ2g4VktlWlVSUjN3WVVHLVFJdXZuQUZkOEF2aHdzenFBbUYtUjJXc0E3TWNZcTRBQ3hjUTZQOVNJTWphc1Rwc0xuZDFJOA?oc=5",
-      "uz": "Стажировки в IT для студентов и начинающих специалистов в Центральной Азии the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnBwMm8xRDRiblc1WmR0MGRtSFdYbGJXMDhxaTRzMjhEY2laRTBHUG5XT0hxYVNiZW5kcV9tZEczc0szRjd4bkg1eFlSY1RLZExHOTI1N2wtM1NJNHZZNGNjbElvTDBWVUZtQjZSQ2g4VktlWlVSUjN3WVVHLVFJdXZuQUZkOEF2aHdzenFBbUYtUjJXc0E3TWNZcTRBQ3hjUTZQOVNJTWphc1Rwc0xuZDFJOA?oc=5",
-      "en": "Стажировки в IT для студентов и начинающих специалистов в Центральной Азии the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnBwMm8xRDRiblc1WmR0MGRtSFdYbGJXMDhxaTRzMjhEY2laRTBHUG5XT0hxYVNiZW5kcV9tZEczc0szRjd4bkg1eFlSY1RLZExHOTI1N2wtM1NJNHZZNGNjbElvTDBWVUZtQjZSQ2g4VktlWlVSUjN3WVVHLVFJdXZuQUZkOEF2aHdzenFBbUYtUjJXc0E3TWNZcTRBQ3hjUTZQOVNJTWphc1Rwc0xuZDFJOA?oc=5"
+      "ru": "IT Community Roadshow в Бухаре Spot.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENmRfZVZGMjh4TWxlR2VJdXBudGhrdUdOXzFfdnczT0RId2J5RDhnb3Vzd09qRnotSE9hN0wwT1otcDJMdmJraGppTHdtS2NtU2VhWnBadzlMZmI0TC1hTGd6RkE?oc=5",
+      "uz": "IT Community Roadshow в Бухаре Spot.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENmRfZVZGMjh4TWxlR2VJdXBudGhrdUdOXzFfdnczT0RId2J5RDhnb3Vzd09qRnotSE9hN0wwT1otcDJMdmJraGppTHdtS2NtU2VhWnBadzlMZmI0TC1hTGd6RkE?oc=5",
+      "en": "IT Community Roadshow в Бухаре Spot.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENmRfZVZGMjh4TWxlR2VJdXBudGhrdUdOXzFfdnczT0RId2J5RDhnb3Vzd09qRnotSE9hN0wwT1otcDJMdmJraGppTHdtS2NtU2VhWnBadzlMZmI0TC1hTGd6RkE?oc=5"
+    }
+  },
+  {
+    "badge": "📰 Новости",
+    "t": {
+      "ru": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line - GOV.KZ",
+      "uz": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line - GOV.KZ",
+      "en": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line - GOV.KZ"
+    },
+    "b": {
+      "ru": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line GOV.KZ. Подробнее: https://news.google.com/rss/articles/CBMie0FVX3lxTFBENjBWUU1lR2l6LWxKQWxmLVlEbjREUTFVOFlBWjNqcktKdTZNZFhTSnhsbjlnRUtnbzNEWXFQV0VTczB3VHhXWnY3U2x5bVR6R2dVT29RQk1DU2FuMXZ2RHRPM0w3Ymo1X3lSU1JlaXBSNFpJQnZlUkdLNA?oc=5",
+      "uz": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line GOV.KZ. Подробнее: https://news.google.com/rss/articles/CBMie0FVX3lxTFBENjBWUU1lR2l6LWxKQWxmLVlEbjREUTFVOFlBWjNqcktKdTZNZFhTSnhsbjlnRUtnbzNEWXFQV0VTczB3VHhXWnY3U2x5bVR6R2dVT29RQk1DU2FuMXZ2RHRPM0w3Ymo1X3lSU1JlaXBSNFpJQnZlUkdLNA?oc=5",
+      "en": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line GOV.KZ. Подробнее: https://news.google.com/rss/articles/CBMie0FVX3lxTFBENjBWUU1lR2l6LWxKQWxmLVlEbjREUTFVOFlBWjNqcktKdTZNZFhTSnhsbjlnRUtnbzNEWXFQV0VTczB3VHhXWnY3U2x5bVR6R2dVT29RQk1DU2FuMXZ2RHRPM0w3Ymo1X3lSU1JlaXBSNFpJQnZlUkdLNA?oc=5"
+    }
+  },
+  {
+    "badge": "🚀 Стартапы",
+    "t": {
+      "ru": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award - the-tech.media",
+      "uz": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award - the-tech.media",
+      "en": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award - the-tech.media"
+    },
+    "b": {
+      "ru": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlDT0Z4UThwUFRPdndobTAyeGF5QTRzbDNkYmdOcklHVkFKN1NQUF80WFJOakRMZ1BfcEE4bWdublBhVU1ROUUyc2ExanZld2ZMeERMUzZkZkE2RVZOc2w5dUJBdkExVE1ubF9tdjZVemF6SjlSX205bWpieVd4NURKdDZzaDZQbkl5S0wwbmJHaUctdEVPaG14ZjNhNC1mN2JfakE0MA?oc=5",
+      "uz": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlDT0Z4UThwUFRPdndobTAyeGF5QTRzbDNkYmdOcklHVkFKN1NQUF80WFJOakRMZ1BfcEE4bWdublBhVU1ROUUyc2ExanZld2ZMeERMUzZkZkE2RVZOc2w5dUJBdkExVE1ubF9tdjZVemF6SjlSX205bWpieVd4NURKdDZzaDZQbkl5S0wwbmJHaUctdEVPaG14ZjNhNC1mN2JfakE0MA?oc=5",
+      "en": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlDT0Z4UThwUFRPdndobTAyeGF5QTRzbDNkYmdOcklHVkFKN1NQUF80WFJOakRMZ1BfcEE4bWdublBhVU1ROUUyc2ExanZld2ZMeERMUzZkZkE2RVZOc2w5dUJBdkExVE1ubF9tdjZVemF6SjlSX205bWpieVd4NURKdDZzaDZQbkl5S0wwbmJHaUctdEVPaG14ZjNhNC1mN2JfakE0MA?oc=5"
     }
   },
   {
@@ -49,45 +88,6 @@
       "ru": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUliZW54emd1V0VBdU1wZzltWlZRNEdEZDVLSkdXeENYZlZGUGhmNUpUVjZXZW55UlpfRmprZlJuWVg5cUlaQ250MWVhT3U2bWJqbWJPb2NSd1dtVU5zblV0Q1FNM0tlOHNERWhOSU04SVdFUkNQdGV4X1RyNDZwdk5LWEhrNnRubVVfSU5OMl9NR3NCVldZQ2p3STkxQlBOSV9tNXFTTUJKVUlp?oc=5",
       "uz": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUliZW54emd1V0VBdU1wZzltWlZRNEdEZDVLSkdXeENYZlZGUGhmNUpUVjZXZW55UlpfRmprZlJuWVg5cUlaQ250MWVhT3U2bWJqbWJPb2NSd1dtVU5zblV0Q1FNM0tlOHNERWhOSU04SVdFUkNQdGV4X1RyNDZwdk5LWEhrNnRubVVfSU5OMl9NR3NCVldZQ2p3STkxQlBOSV9tNXFTTUJKVUlp?oc=5",
       "en": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUliZW54emd1V0VBdU1wZzltWlZRNEdEZDVLSkdXeENYZlZGUGhmNUpUVjZXZW55UlpfRmprZlJuWVg5cUlaQ250MWVhT3U2bWJqbWJPb2NSd1dtVU5zblV0Q1FNM0tlOHNERWhOSU04SVdFUkNQdGV4X1RyNDZwdk5LWEhrNnRubVVfSU5OMl9NR3NCVldZQ2p3STkxQlBOSV9tNXFTTUJKVUlp?oc=5"
-    }
-  },
-  {
-    "badge": "🤖 AI",
-    "t": {
-      "ru": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане - UzDaily",
-      "uz": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане - UzDaily",
-      "en": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане - UzDaily"
-    },
-    "b": {
-      "ru": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане UzDaily. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnB6NzYwOHZGU0tWM09BSzgwdlZDdjdpUWw0V1VodWtfa1UzdmctODVzY2NsTzFXMHdUaEhxZVFHSHd3UTZGcEpSNlFxb0ZvVjVoYVB6VGVtRnVJYXVTNEc5Z0RoS0NybHpJemVhQ29SLS1mX1l3UnlWaURabUhZRDI1cFRlUDhfRk05TVZkTmktWFFCQU96UDl6VXdzdERpT29wZWhEbGtxSTc0RFg0R3JERzRtdw?oc=5",
-      "uz": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане UzDaily. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnB6NzYwOHZGU0tWM09BSzgwdlZDdjdpUWw0V1VodWtfa1UzdmctODVzY2NsTzFXMHdUaEhxZVFHSHd3UTZGcEpSNlFxb0ZvVjVoYVB6VGVtRnVJYXVTNEc5Z0RoS0NybHpJemVhQ29SLS1mX1l3UnlWaURabUhZRDI1cFRlUDhfRk05TVZkTmktWFFCQU96UDl6VXdzdERpT29wZWhEbGtxSTc0RFg0R3JERzRtdw?oc=5",
-      "en": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане UzDaily. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnB6NzYwOHZGU0tWM09BSzgwdlZDdjdpUWw0V1VodWtfa1UzdmctODVzY2NsTzFXMHdUaEhxZVFHSHd3UTZGcEpSNlFxb0ZvVjVoYVB6VGVtRnVJYXVTNEc5Z0RoS0NybHpJemVhQ29SLS1mX1l3UnlWaURabUhZRDI1cFRlUDhfRk05TVZkTmktWFFCQU96UDl6VXdzdERpT29wZWhEbGtxSTc0RFg0R3JERzRtdw?oc=5"
-    }
-  },
-  {
-    "badge": "🚀 Стартапы",
-    "t": {
-      "ru": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award - the-tech.media",
-      "uz": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award - the-tech.media",
-      "en": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award - the-tech.media"
-    },
-    "b": {
-      "ru": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlDT0Z4UThwUFRPdndobTAyeGF5QTRzbDNkYmdOcklHVkFKN1NQUF80WFJOakRMZ1BfcEE4bWdublBhVU1ROUUyc2ExanZld2ZMeERMUzZkZkE2RVZOc2w5dUJBdkExVE1ubF9tdjZVemF6SjlSX205bWpieVd4NURKdDZzaDZQbkl5S0wwbmJHaUctdEVPaG14ZjNhNC1mN2JfakE0MA?oc=5",
-      "uz": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlDT0Z4UThwUFRPdndobTAyeGF5QTRzbDNkYmdOcklHVkFKN1NQUF80WFJOakRMZ1BfcEE4bWdublBhVU1ROUUyc2ExanZld2ZMeERMUzZkZkE2RVZOc2w5dUJBdkExVE1ubF9tdjZVemF6SjlSX205bWpieVd4NURKdDZzaDZQbkl5S0wwbmJHaUctdEVPaG14ZjNhNC1mN2JfakE0MA?oc=5",
-      "en": "Стартапы Узбекистана могут привлечь до $125 000 в рамках President Tech Award the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlDT0Z4UThwUFRPdndobTAyeGF5QTRzbDNkYmdOcklHVkFKN1NQUF80WFJOakRMZ1BfcEE4bWdublBhVU1ROUUyc2ExanZld2ZMeERMUzZkZkE2RVZOc2w5dUJBdkExVE1ubF9tdjZVemF6SjlSX205bWpieVd4NURKdDZzaDZQbkl5S0wwbmJHaUctdEVPaG14ZjNhNC1mN2JfakE0MA?oc=5"
-    }
-  },
-  {
-    "badge": "🤖 AI",
-    "t": {
-      "ru": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg",
-      "uz": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg",
-      "en": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg"
-    },
-    "b": {
-      "ru": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5",
-      "uz": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5",
-      "en": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5"
     }
   }
 ]
