@@ -1,15 +1,67 @@
 [
   {
-    "badge": "🚀 Стартапы",
+    "badge": "🤖 AI",
     "t": {
-      "ru": "В Ташкенте пройдет первый в Центральной Азии Techstars Startup Week - the-tech.media",
-      "uz": "В Ташкенте пройдет первый в Центральной Азии Techstars Startup Week - the-tech.media",
-      "en": "В Ташкенте пройдет первый в Центральной Азии Techstars Startup Week - the-tech.media"
+      "ru": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок - the-tech.kz",
+      "uz": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок - the-tech.kz",
+      "en": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок - the-tech.kz"
     },
     "b": {
-      "ru": "В Ташкенте пройдет первый в Центральной Азии Techstars Startup Week the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGFJTVgwMmY4WTFJTE00Z1VNSUZYU2tGTGVhYUR3b1N1MFVLX1I2SHJfN1h4SER0VjlmS1lBTmtFWlMzT0dVT2NRaV9IVGNrMmZpdVFEZEpMeFQtdkNoWUhqM3BIQ1FHdTYzQ2xaTVlyNzFsd0x0YTR5cVNkcjRzRWNtVnFjTDZMSTBRU3lzWXFhVTJ6UWJFNlVSVDM?oc=5",
-      "uz": "В Ташкенте пройдет первый в Центральной Азии Techstars Startup Week the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGFJTVgwMmY4WTFJTE00Z1VNSUZYU2tGTGVhYUR3b1N1MFVLX1I2SHJfN1h4SER0VjlmS1lBTmtFWlMzT0dVT2NRaV9IVGNrMmZpdVFEZEpMeFQtdkNoWUhqM3BIQ1FHdTYzQ2xaTVlyNzFsd0x0YTR5cVNkcjRzRWNtVnFjTDZMSTBRU3lzWXFhVTJ6UWJFNlVSVDM?oc=5",
-      "en": "В Ташкенте пройдет первый в Центральной Азии Techstars Startup Week the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGFJTVgwMmY4WTFJTE00Z1VNSUZYU2tGTGVhYUR3b1N1MFVLX1I2SHJfN1h4SER0VjlmS1lBTmtFWlMzT0dVT2NRaV9IVGNrMmZpdVFEZEpMeFQtdkNoWUhqM3BIQ1FHdTYzQ2xaTVlyNzFsd0x0YTR5cVNkcjRzRWNtVnFjTDZMSTBRU3lzWXFhVTJ6UWJFNlVSVDM?oc=5"
+      "ru": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок the-tech.kz. Подробнее: https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0M2S2J5XzhPMVIyT1JSekllSmxPTWtJWTZqZ0xyanFCRHBzWFVzMzExV3JvZ00ycklmb1M5bE91VnRPRk9tcENBM3BVTEY2ZGlNa0ZHWU1jdW9EMGowamplb3QtMkNXbGZjM1hvdHFUOFdtWTA5bXo1YXpNVlA4cWo4X3FoeThJUDNIUmFGWklOXzBPWk8xTk5DYTFNaDlTYTZnT2Z3RU9aaUlXYU5GRWhlZnV6RVcwMzBTcV9WTTI5cThWRW1kZV9Waw?oc=5",
+      "uz": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок the-tech.kz. Подробнее: https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0M2S2J5XzhPMVIyT1JSekllSmxPTWtJWTZqZ0xyanFCRHBzWFVzMzExV3JvZ00ycklmb1M5bE91VnRPRk9tcENBM3BVTEY2ZGlNa0ZHWU1jdW9EMGowamplb3QtMkNXbGZjM1hvdHFUOFdtWTA5bXo1YXpNVlA4cWo4X3FoeThJUDNIUmFGWklOXzBPWk8xTk5DYTFNaDlTYTZnT2Z3RU9aaUlXYU5GRWhlZnV6RVcwMzBTcV9WTTI5cThWRW1kZV9Waw?oc=5",
+      "en": "Узбекистанец создал AI для раннего выявления рисков для здоровья — теперь стартап выходит на глобальный рынок the-tech.kz. Подробнее: https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0M2S2J5XzhPMVIyT1JSekllSmxPTWtJWTZqZ0xyanFCRHBzWFVzMzExV3JvZ00ycklmb1M5bE91VnRPRk9tcENBM3BVTEY2ZGlNa0ZHWU1jdW9EMGowamplb3QtMkNXbGZjM1hvdHFUOFdtWTA5bXo1YXpNVlA4cWo4X3FoeThJUDNIUmFGWklOXzBPWk8xTk5DYTFNaDlTYTZnT2Z3RU9aaUlXYU5GRWhlZnV6RVcwMzBTcV9WTTI5cThWRW1kZV9Waw?oc=5"
+    }
+  },
+  {
+    "badge": "📰 Новости",
+    "t": {
+      "ru": "WomenInTech. Истории успешных женщин из Таджикистана и Узб… - the-tech.media",
+      "uz": "WomenInTech. Истории успешных женщин из Таджикистана и Узб… - the-tech.media",
+      "en": "WomenInTech. Истории успешных женщин из Таджикистана и Узб… - the-tech.media"
+    },
+    "b": {
+      "ru": "WomenInTech. Истории успешных женщин из Таджикистана и Узб… the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiygFBVV95cUxORmI4WnVxMXN5UUNfVEVlX1NDTG1PMXpCejd1Y29PR0VzZTI3X2hpVjRLdU9pV1VPX1FPR3JDekRYc2IzZFdIZld1N1pjaFpwcjdPYjYtNmZ2YmFpWDM3aEtORkstS2h2UmhIRTB3TjRqQlNuYWVHYzlTVkkyNnFwUUU4U2w0SjdmV2VQU3ZydFhOMEhFdlNBTThNMXNIemt5S1JNSkVrdXFCTkNUS00xQnUzdG16MEVBcG1GaGlnYWppTnFWdGNldlh3?oc=5",
+      "uz": "WomenInTech. Истории успешных женщин из Таджикистана и Узб… the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiygFBVV95cUxORmI4WnVxMXN5UUNfVEVlX1NDTG1PMXpCejd1Y29PR0VzZTI3X2hpVjRLdU9pV1VPX1FPR3JDekRYc2IzZFdIZld1N1pjaFpwcjdPYjYtNmZ2YmFpWDM3aEtORkstS2h2UmhIRTB3TjRqQlNuYWVHYzlTVkkyNnFwUUU4U2w0SjdmV2VQU3ZydFhOMEhFdlNBTThNMXNIemt5S1JNSkVrdXFCTkNUS00xQnUzdG16MEVBcG1GaGlnYWppTnFWdGNldlh3?oc=5",
+      "en": "WomenInTech. Истории успешных женщин из Таджикистана и Узб… the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiygFBVV95cUxORmI4WnVxMXN5UUNfVEVlX1NDTG1PMXpCejd1Y29PR0VzZTI3X2hpVjRLdU9pV1VPX1FPR3JDekRYc2IzZFdIZld1N1pjaFpwcjdPYjYtNmZ2YmFpWDM3aEtORkstS2h2UmhIRTB3TjRqQlNuYWVHYzlTVkkyNnFwUUU4U2w0SjdmV2VQU3ZydFhOMEhFdlNBTThNMXNIemt5S1JNSkVrdXFCTkNUS00xQnUzdG16MEVBcG1GaGlnYWppTnFWdGNldlh3?oc=5"
+    }
+  },
+  {
+    "badge": "📰 Новости",
+    "t": {
+      "ru": "Building abroad does not have to mean leaving us behind - the-tech.media",
+      "uz": "Building abroad does not have to mean leaving us behind - the-tech.media",
+      "en": "Building abroad does not have to mean leaving us behind - the-tech.media"
+    },
+    "b": {
+      "ru": "Building abroad does not have to mean leaving us behind the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1B3ZzRVMGpXb0Jla1Jib2RnQTl0Y1NzRkNrMWtWSVVvV0lKRVFDUDh4ZTdSd1h5LUlfSUdfd1o3dklhOHlLRFlURTFpSzlkTF9mYUFla1lBT0w2d08tbXRKYUd1a256ZThkdmgtUTc3QVJPSHpVLW0wVkRPZWFGWW02aDNXT05JclRoLVpiVFM?oc=5",
+      "uz": "Building abroad does not have to mean leaving us behind the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1B3ZzRVMGpXb0Jla1Jib2RnQTl0Y1NzRkNrMWtWSVVvV0lKRVFDUDh4ZTdSd1h5LUlfSUdfd1o3dklhOHlLRFlURTFpSzlkTF9mYUFla1lBT0w2d08tbXRKYUd1a256ZThkdmgtUTc3QVJPSHpVLW0wVkRPZWFGWW02aDNXT05JclRoLVpiVFM?oc=5",
+      "en": "Building abroad does not have to mean leaving us behind the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1B3ZzRVMGpXb0Jla1Jib2RnQTl0Y1NzRkNrMWtWSVVvV0lKRVFDUDh4ZTdSd1h5LUlfSUdfd1o3dklhOHlLRFlURTFpSzlkTF9mYUFla1lBT0w2d08tbXRKYUd1a256ZThkdmgtUTc3QVJPSHpVLW0wVkRPZWFGWW02aDNXT05JclRoLVpiVFM?oc=5"
+    }
+  },
+  {
+    "badge": "📰 Новости",
+    "t": {
+      "ru": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line - GOV.KZ",
+      "uz": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line - GOV.KZ",
+      "en": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line - GOV.KZ"
+    },
+    "b": {
+      "ru": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line GOV.KZ. Подробнее: https://news.google.com/rss/articles/CBMie0FVX3lxTFBENjBWUU1lR2l6LWxKQWxmLVlEbjREUTFVOFlBWjNqcktKdTZNZFhTSnhsbjlnRUtnbzNEWXFQV0VTczB3VHhXWnY3U2x5bVR6R2dVT29RQk1DU2FuMXZ2RHRPM0w3Ymo1X3lSU1JlaXBSNFpJQnZlUkdLNA?oc=5",
+      "uz": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line GOV.KZ. Подробнее: https://news.google.com/rss/articles/CBMie0FVX3lxTFBENjBWUU1lR2l6LWxKQWxmLVlEbjREUTFVOFlBWjNqcktKdTZNZFhTSnhsbjlnRUtnbzNEWXFQV0VTczB3VHhXWnY3U2x5bVR6R2dVT29RQk1DU2FuMXZ2RHRPM0w3Ymo1X3lSU1JlaXBSNFpJQnZlUkdLNA?oc=5",
+      "en": "Kassym-Jomart Tokayev and Ilham Aliyev Participate in Launch of Trans-Caspian Fiber-Optic Line GOV.KZ. Подробнее: https://news.google.com/rss/articles/CBMie0FVX3lxTFBENjBWUU1lR2l6LWxKQWxmLVlEbjREUTFVOFlBWjNqcktKdTZNZFhTSnhsbjlnRUtnbzNEWXFQV0VTczB3VHhXWnY3U2x5bVR6R2dVT29RQk1DU2FuMXZ2RHRPM0w3Ymo1X3lSU1JlaXBSNFpJQnZlUkdLNA?oc=5"
+    }
+  },
+  {
+    "badge": "💼 Карьера",
+    "t": {
+      "ru": "Как вести LinkedIn, чтобы найти работу и не навредить карьере - the-tech.media",
+      "uz": "Как вести LinkedIn, чтобы найти работу и не навредить карьере - the-tech.media",
+      "en": "Как вести LinkedIn, чтобы найти работу и не навредить карьере - the-tech.media"
+    },
+    "b": {
+      "ru": "Как вести LinkedIn, чтобы найти работу и не навредить карьере the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWFoMlFtdExtaVY3WW00YmdqaFI0bDJXVmxsMzJMaEgzVk1oQWJ4X3pYSTdVeENfRW5HZmVZdjRHQkVjRi1ONWMxTjdkQS1IMDRYY0pIZXhjc2hKY2t4QXlBNjJudjJpSEJuajZJbC1ac2wyVDd0bWhWLThFZ2dFSFdqT2ltdWw3OHlyOVNUS3BrVThHSVE?oc=5",
+      "uz": "Как вести LinkedIn, чтобы найти работу и не навредить карьере the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWFoMlFtdExtaVY3WW00YmdqaFI0bDJXVmxsMzJMaEgzVk1oQWJ4X3pYSTdVeENfRW5HZmVZdjRHQkVjRi1ONWMxTjdkQS1IMDRYY0pIZXhjc2hKY2t4QXlBNjJudjJpSEJuajZJbC1ac2wyVDd0bWhWLThFZ2dFSFdqT2ltdWw3OHlyOVNUS3BrVThHSVE?oc=5",
+      "en": "Как вести LinkedIn, чтобы найти работу и не навредить карьере the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMilgFBVV95cUxOeWFoMlFtdExtaVY3WW00YmdqaFI0bDJXVmxsMzJMaEgzVk1oQWJ4X3pYSTdVeENfRW5HZmVZdjRHQkVjRi1ONWMxTjdkQS1IMDRYY0pIZXhjc2hKY2t4QXlBNjJudjJpSEJuajZJbC1ac2wyVDd0bWhWLThFZ2dFSFdqT2ltdWw3OHlyOVNUS3BrVThHSVE?oc=5"
     }
   },
   {
@@ -28,66 +80,14 @@
   {
     "badge": "🤖 AI",
     "t": {
-      "ru": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане - UzDaily",
-      "uz": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане - UzDaily",
-      "en": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане - UzDaily"
+      "ru": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg",
+      "uz": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg",
+      "en": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg"
     },
     "b": {
-      "ru": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане UzDaily. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnB6NzYwOHZGU0tWM09BSzgwdlZDdjdpUWw0V1VodWtfa1UzdmctODVzY2NsTzFXMHdUaEhxZVFHSHd3UTZGcEpSNlFxb0ZvVjVoYVB6VGVtRnVJYXVTNEc5Z0RoS0NybHpJemVhQ29SLS1mX1l3UnlWaURabUhZRDI1cFRlUDhfRk05TVZkTmktWFFCQU96UDl6VXdzdERpT29wZWhEbGtxSTc0RFg0R3JERzRtdw?oc=5",
-      "uz": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане UzDaily. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnB6NzYwOHZGU0tWM09BSzgwdlZDdjdpUWw0V1VodWtfa1UzdmctODVzY2NsTzFXMHdUaEhxZVFHSHd3UTZGcEpSNlFxb0ZvVjVoYVB6VGVtRnVJYXVTNEc5Z0RoS0NybHpJemVhQ29SLS1mX1l3UnlWaURabUhZRDI1cFRlUDhfRk05TVZkTmktWFFCQU96UDl6VXdzdERpT29wZWhEbGtxSTc0RFg0R3JERzRtdw?oc=5",
-      "en": "«Классифайд нового поколения»: Основатель Listee Виталий Туманов — о том, как создать комфортную и безопасную онлайн-среду для частных сделок в Узбекистане UzDaily. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnB6NzYwOHZGU0tWM09BSzgwdlZDdjdpUWw0V1VodWtfa1UzdmctODVzY2NsTzFXMHdUaEhxZVFHSHd3UTZGcEpSNlFxb0ZvVjVoYVB6VGVtRnVJYXVTNEc5Z0RoS0NybHpJemVhQ29SLS1mX1l3UnlWaURabUhZRDI1cFRlUDhfRk05TVZkTmktWFFCQU96UDl6VXdzdERpT29wZWhEbGtxSTc0RFg0R3JERzRtdw?oc=5"
-    }
-  },
-  {
-    "badge": "📰 Новости",
-    "t": {
-      "ru": "IT-афиша: главные технологические события в сентябре 2026 года - https://the-tech.kz/",
-      "uz": "IT-афиша: главные технологические события в сентябре 2026 года - https://the-tech.kz/",
-      "en": "IT-афиша: главные технологические события в сентябре 2026 года - https://the-tech.kz/"
-    },
-    "b": {
-      "ru": "IT-афиша: главные технологические события в сентябре 2026 года https://the-tech.kz/. Подробнее: https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3p1eEFBdzQtZG1CVUpXNF85UFgybzZOUWE1Vm5OZjl5alNmMElmcVBteDlKWFlPckE4Q0JQQmZ0LXc1NHIyUFItdWRMWF9JSFdvYVpOaWRWak15cWh3X3ZYQjc2alVPRW01S05xZUJMamM3anNQYTZqOXhRRFRlNlRXNVpiNkMzY2ZYNEt1UQ?oc=5",
-      "uz": "IT-афиша: главные технологические события в сентябре 2026 года https://the-tech.kz/. Подробнее: https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3p1eEFBdzQtZG1CVUpXNF85UFgybzZOUWE1Vm5OZjl5alNmMElmcVBteDlKWFlPckE4Q0JQQmZ0LXc1NHIyUFItdWRMWF9JSFdvYVpOaWRWak15cWh3X3ZYQjc2alVPRW01S05xZUJMamM3anNQYTZqOXhRRFRlNlRXNVpiNkMzY2ZYNEt1UQ?oc=5",
-      "en": "IT-афиша: главные технологические события в сентябре 2026 года https://the-tech.kz/. Подробнее: https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3p1eEFBdzQtZG1CVUpXNF85UFgybzZOUWE1Vm5OZjl5alNmMElmcVBteDlKWFlPckE4Q0JQQmZ0LXc1NHIyUFItdWRMWF9JSFdvYVpOaWRWak15cWh3X3ZYQjc2alVPRW01S05xZUJMamM3anNQYTZqOXhRRFRlNlRXNVpiNkMzY2ZYNEt1UQ?oc=5"
-    }
-  },
-  {
-    "badge": "🤖 AI",
-    "t": {
-      "ru": "В Узбекистане пройдет AI-хакатон с призовым фондом 150 миллионов сумов - the-tech.media",
-      "uz": "В Узбекистане пройдет AI-хакатон с призовым фондом 150 миллионов сумов - the-tech.media",
-      "en": "В Узбекистане пройдет AI-хакатон с призовым фондом 150 миллионов сумов - the-tech.media"
-    },
-    "b": {
-      "ru": "В Узбекистане пройдет AI-хакатон с призовым фондом 150 миллионов сумов the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnl1MmFKeUJ2eFdKbnh2LThUaUtwZEVZZkYzZmlHVDg4NXotS3FXcXh1M0kzVEwtYU01XzZOSk56ZnJ6Q0hHdW1INWRmZTBlQnRXcVk5dkpQdGppWnBpLWtOWmFaNVJpTjc0YWxHOHFvRFMtNmwxQTc0N3JYQS0tUWxFckxzYUt6X2Y3QkxwLVhOTHdwUkwxVENwSmprYmc?oc=5",
-      "uz": "В Узбекистане пройдет AI-хакатон с призовым фондом 150 миллионов сумов the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnl1MmFKeUJ2eFdKbnh2LThUaUtwZEVZZkYzZmlHVDg4NXotS3FXcXh1M0kzVEwtYU01XzZOSk56ZnJ6Q0hHdW1INWRmZTBlQnRXcVk5dkpQdGppWnBpLWtOWmFaNVJpTjc0YWxHOHFvRFMtNmwxQTc0N3JYQS0tUWxFckxzYUt6X2Y3QkxwLVhOTHdwUkwxVENwSmprYmc?oc=5",
-      "en": "В Узбекистане пройдет AI-хакатон с призовым фондом 150 миллионов сумов the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnl1MmFKeUJ2eFdKbnh2LThUaUtwZEVZZkYzZmlHVDg4NXotS3FXcXh1M0kzVEwtYU01XzZOSk56ZnJ6Q0hHdW1INWRmZTBlQnRXcVk5dkpQdGppWnBpLWtOWmFaNVJpTjc0YWxHOHFvRFMtNmwxQTc0N3JYQS0tUWxFckxzYUt6X2Y3QkxwLVhOTHdwUkwxVENwSmprYmc?oc=5"
-    }
-  },
-  {
-    "badge": "📰 Новости",
-    "t": {
-      "ru": "Servercore провёл исследование применения ИИ в Центральной Азии – Новости Узбекистана - Газета.uz",
-      "uz": "Servercore провёл исследование применения ИИ в Центральной Азии – Новости Узбекистана - Газета.uz",
-      "en": "Servercore провёл исследование применения ИИ в Центральной Азии – Новости Узбекистана - Газета.uz"
-    },
-    "b": {
-      "ru": "Servercore провёл исследование применения ИИ в Центральной Азии – Новости Узбекистана Газета.uz. Подробнее: https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cGlHdzZIUFgyZ1JTZlJMNXpWNXJmSHZWM24xUkJVYzR5bU9va2wzYVhXbHRhOU1uSkE0WVA3ZHBkUnI4STBsbXB5V0tXbWJDam9vaUU4d2lkeVk?oc=5",
-      "uz": "Servercore провёл исследование применения ИИ в Центральной Азии – Новости Узбекистана Газета.uz. Подробнее: https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cGlHdzZIUFgyZ1JTZlJMNXpWNXJmSHZWM24xUkJVYzR5bU9va2wzYVhXbHRhOU1uSkE0WVA3ZHBkUnI4STBsbXB5V0tXbWJDam9vaUU4d2lkeVk?oc=5",
-      "en": "Servercore провёл исследование применения ИИ в Центральной Азии – Новости Узбекистана Газета.uz. Подробнее: https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cGlHdzZIUFgyZ1JTZlJMNXpWNXJmSHZWM24xUkJVYzR5bU9va2wzYVhXbHRhOU1uSkE0WVA3ZHBkUnI4STBsbXB5V0tXbWJDam9vaUU4d2lkeVk?oc=5"
-    }
-  },
-  {
-    "badge": "📰 Новости",
-    "t": {
-      "ru": "Как узбекистанец Шохрух Ибрагимов строит новую tech-экосистему Центральной Евразии - https://the-tech.kz/",
-      "uz": "Как узбекистанец Шохрух Ибрагимов строит новую tech-экосистему Центральной Евразии - https://the-tech.kz/",
-      "en": "Как узбекистанец Шохрух Ибрагимов строит новую tech-экосистему Центральной Евразии - https://the-tech.kz/"
-    },
-    "b": {
-      "ru": "Как узбекистанец Шохрух Ибрагимов строит новую tech-экосистему Центральной Евразии https://the-tech.kz/. Подробнее: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3lJNjRYMHhoYmpZZVlVb2tnaHRkczdxVVB4SmZhejdtRHUzNXQ2VHFFU1JOZ25NUmp4TnFzSjNxZXNRSHZjWFFHWmlMZFAwM0hXVzlrTlNpNDNWdkViNHk3d0Z4eXZRQmhMdVVmMnVIQUduOVhuZ1djdWFyRlRUTUdLZmtWSUhYQWNRYzdlZUE4UUZxanhqRzdNLUFTNEd6RV9pZVdwaXZDbzhLYVRBVmROUlhqTTlrYV9v?oc=5",
-      "uz": "Как узбекистанец Шохрух Ибрагимов строит новую tech-экосистему Центральной Евразии https://the-tech.kz/. Подробнее: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3lJNjRYMHhoYmpZZVlVb2tnaHRkczdxVVB4SmZhejdtRHUzNXQ2VHFFU1JOZ25NUmp4TnFzSjNxZXNRSHZjWFFHWmlMZFAwM0hXVzlrTlNpNDNWdkViNHk3d0Z4eXZRQmhMdVVmMnVIQUduOVhuZ1djdWFyRlRUTUdLZmtWSUhYQWNRYzdlZUE4UUZxanhqRzdNLUFTNEd6RV9pZVdwaXZDbzhLYVRBVmROUlhqTTlrYV9v?oc=5",
-      "en": "Как узбекистанец Шохрух Ибрагимов строит новую tech-экосистему Центральной Евразии https://the-tech.kz/. Подробнее: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3lJNjRYMHhoYmpZZVlVb2tnaHRkczdxVVB4SmZhejdtRHUzNXQ2VHFFU1JOZ25NUmp4TnFzSjNxZXNRSHZjWFFHWmlMZFAwM0hXVzlrTlNpNDNWdkViNHk3d0Z4eXZRQmhMdVVmMnVIQUduOVhuZ1djdWFyRlRUTUdLZmtWSUhYQWNRYzdlZUE4UUZxanhqRzdNLUFTNEd6RV9pZVdwaXZDbzhLYVRBVmROUlhqTTlrYV9v?oc=5"
+      "ru": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5",
+      "uz": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5",
+      "en": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5"
     }
   }
 ]
