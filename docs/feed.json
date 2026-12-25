@@ -15,27 +15,66 @@
   {
     "badge": "🚀 Стартапы",
     "t": {
-      "ru": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки - the-tech.media",
-      "uz": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки - the-tech.media",
-      "en": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки - the-tech.media"
+      "ru": "Как девушка из Ташкента создала AgriTech-стартап, который помогает фермерам находить покупателей - the-tech.media",
+      "uz": "Как девушка из Ташкента создала AgriTech-стартап, который помогает фермерам находить покупателей - the-tech.media",
+      "en": "Как девушка из Ташкента создала AgriTech-стартап, который помогает фермерам находить покупателей - the-tech.media"
     },
     "b": {
-      "ru": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUliZW54emd1V0VBdU1wZzltWlZRNEdEZDVLSkdXeENYZlZGUGhmNUpUVjZXZW55UlpfRmprZlJuWVg5cUlaQ250MWVhT3U2bWJqbWJPb2NSd1dtVU5zblV0Q1FNM0tlOHNERWhOSU04SVdFUkNQdGV4X1RyNDZwdk5LWEhrNnRubVVfSU5OMl9NR3NCVldZQ2p3STkxQlBOSV9tNXFTTUJKVUlp?oc=5",
-      "uz": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUliZW54emd1V0VBdU1wZzltWlZRNEdEZDVLSkdXeENYZlZGUGhmNUpUVjZXZW55UlpfRmprZlJuWVg5cUlaQ250MWVhT3U2bWJqbWJPb2NSd1dtVU5zblV0Q1FNM0tlOHNERWhOSU04SVdFUkNQdGV4X1RyNDZwdk5LWEhrNnRubVVfSU5OMl9NR3NCVldZQ2p3STkxQlBOSV9tNXFTTUJKVUlp?oc=5",
-      "en": "Стартапы Узбекистана и Гонконга получат новые возможности для выхода на рынки the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUliZW54emd1V0VBdU1wZzltWlZRNEdEZDVLSkdXeENYZlZGUGhmNUpUVjZXZW55UlpfRmprZlJuWVg5cUlaQ250MWVhT3U2bWJqbWJPb2NSd1dtVU5zblV0Q1FNM0tlOHNERWhOSU04SVdFUkNQdGV4X1RyNDZwdk5LWEhrNnRubVVfSU5OMl9NR3NCVldZQ2p3STkxQlBOSV9tNXFTTUJKVUlp?oc=5"
+      "ru": "Как девушка из Ташкента создала AgriTech-стартап, который помогает фермерам находить покупателей the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMixwFBVV95cUxPSkVFN3JScXVEZ0h4b1liNXZJdi1mUk40N240OThicjNaY180YXNTQXFkOTFhU3lfQnVPWkpBMV9Ba2ZwVW5VUzR2MlRfZmFhaWNTYm1waUZ3S1RCdld4VTh0cVZZNUVWaDRYSmhKQlc5SDJiUS1wSkNNejNZblE5OXZSWHpmUmFpWEFoaFZnX0NxaUZoNVhsMjZtR1gya25nMW56ejlGRWlRYWE4LTgxSEF2TlpkRkVNNnRIcDFMbVlGRDl4c3E0?oc=5",
+      "uz": "Как девушка из Ташкента создала AgriTech-стартап, который помогает фермерам находить покупателей the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMixwFBVV95cUxPSkVFN3JScXVEZ0h4b1liNXZJdi1mUk40N240OThicjNaY180YXNTQXFkOTFhU3lfQnVPWkpBMV9Ba2ZwVW5VUzR2MlRfZmFhaWNTYm1waUZ3S1RCdld4VTh0cVZZNUVWaDRYSmhKQlc5SDJiUS1wSkNNejNZblE5OXZSWHpmUmFpWEFoaFZnX0NxaUZoNVhsMjZtR1gya25nMW56ejlGRWlRYWE4LTgxSEF2TlpkRkVNNnRIcDFMbVlGRDl4c3E0?oc=5",
+      "en": "Как девушка из Ташкента создала AgriTech-стартап, который помогает фермерам находить покупателей the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMixwFBVV95cUxPSkVFN3JScXVEZ0h4b1liNXZJdi1mUk40N240OThicjNaY180YXNTQXFkOTFhU3lfQnVPWkpBMV9Ba2ZwVW5VUzR2MlRfZmFhaWNTYm1waUZ3S1RCdld4VTh0cVZZNUVWaDRYSmhKQlc5SDJiUS1wSkNNejNZblE5OXZSWHpmUmFpWEFoaFZnX0NxaUZoNVhsMjZtR1gya25nMW56ejlGRWlRYWE4LTgxSEF2TlpkRkVNNnRIcDFMbVlGRDl4c3E0?oc=5"
     }
   },
   {
     "badge": "🚀 Стартапы",
     "t": {
-      "ru": "16 стартапов из Казахстана и Узбекистана представили свои технологии на TechCrunch Disrupt 2026 - the-tech.media",
-      "uz": "16 стартапов из Казахстана и Узбекистана представили свои технологии на TechCrunch Disrupt 2026 - the-tech.media",
-      "en": "16 стартапов из Казахстана и Узбекистана представили свои технологии на TechCrunch Disrupt 2026 - the-tech.media"
+      "ru": "Календарь возможностей для стартапов на август 2026 года - the-tech.media",
+      "uz": "Календарь возможностей для стартапов на август 2026 года - the-tech.media",
+      "en": "Календарь возможностей для стартапов на август 2026 года - the-tech.media"
     },
     "b": {
-      "ru": "16 стартапов из Казахстана и Узбекистана представили свои технологии на TechCrunch Disrupt 2026 the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHJKWDljOEVWQ2I3T21oOF82ZFRKN1VfN0lSdkFIZk5CM1c5X0xRMkNGZ3BxMlVxMjI2aHJ0QWkxcEZrUnN3QUFZVl93MGY5NU13c1pwTm1iNURWRmpIM1VNLThCaWVrRDFGZUtxTTB0cXIxTWJpS0V1dEo2STlwR2t1Y0RYRHNweWtoNVVlYktGMG1MRG5KYXRnbWpDQUVNbmVXRjZrUU1HRUItOFVFWkdwZlVNd2hqSjNzLThZWW4?oc=5",
-      "uz": "16 стартапов из Казахстана и Узбекистана представили свои технологии на TechCrunch Disrupt 2026 the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHJKWDljOEVWQ2I3T21oOF82ZFRKN1VfN0lSdkFIZk5CM1c5X0xRMkNGZ3BxMlVxMjI2aHJ0QWkxcEZrUnN3QUFZVl93MGY5NU13c1pwTm1iNURWRmpIM1VNLThCaWVrRDFGZUtxTTB0cXIxTWJpS0V1dEo2STlwR2t1Y0RYRHNweWtoNVVlYktGMG1MRG5KYXRnbWpDQUVNbmVXRjZrUU1HRUItOFVFWkdwZlVNd2hqSjNzLThZWW4?oc=5",
-      "en": "16 стартапов из Казахстана и Узбекистана представили свои технологии на TechCrunch Disrupt 2026 the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHJKWDljOEVWQ2I3T21oOF82ZFRKN1VfN0lSdkFIZk5CM1c5X0xRMkNGZ3BxMlVxMjI2aHJ0QWkxcEZrUnN3QUFZVl93MGY5NU13c1pwTm1iNURWRmpIM1VNLThCaWVrRDFGZUtxTTB0cXIxTWJpS0V1dEo2STlwR2t1Y0RYRHNweWtoNVVlYktGMG1MRG5KYXRnbWpDQUVNbmVXRjZrUU1HRUItOFVFWkdwZlVNd2hqSjNzLThZWW4?oc=5"
+      "ru": "Календарь возможностей для стартапов на август 2026 года the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMikwFBVV95cUxQMU1mZzhTWjNLSzc3cEQxczNjV2RmZENiN25GSWh4YTQzelFxQWRmNzJES3NHaUdpRVBaUmJ6WHRxQ0dJUUNIS0tzMzhKVFNSWXhvdXJ4UTU1Vy1qblpkaExOTmdiQmlZZnV1MDFJMy1rQ0x4UU1RTk1sZWQzRWN5S3VYMjJuVjNZX0xIdDVab3R0VWs?oc=5",
+      "uz": "Календарь возможностей для стартапов на август 2026 года the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMikwFBVV95cUxQMU1mZzhTWjNLSzc3cEQxczNjV2RmZENiN25GSWh4YTQzelFxQWRmNzJES3NHaUdpRVBaUmJ6WHRxQ0dJUUNIS0tzMzhKVFNSWXhvdXJ4UTU1Vy1qblpkaExOTmdiQmlZZnV1MDFJMy1rQ0x4UU1RTk1sZWQzRWN5S3VYMjJuVjNZX0xIdDVab3R0VWs?oc=5",
+      "en": "Календарь возможностей для стартапов на август 2026 года the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMikwFBVV95cUxQMU1mZzhTWjNLSzc3cEQxczNjV2RmZENiN25GSWh4YTQzelFxQWRmNzJES3NHaUdpRVBaUmJ6WHRxQ0dJUUNIS0tzMzhKVFNSWXhvdXJ4UTU1Vy1qblpkaExOTmdiQmlZZnV1MDFJMy1rQ0x4UU1RTk1sZWQzRWN5S3VYMjJuVjNZX0xIdDVab3R0VWs?oc=5"
+    }
+  },
+  {
+    "badge": "🚀 Стартапы",
+    "t": {
+      "ru": "School 21 исполнилось три года: 250 выпускников, 46 стартап-проектов и новая лаборатория для бизнеса - Repost.uz",
+      "uz": "School 21 исполнилось три года: 250 выпускников, 46 стартап-проектов и новая лаборатория для бизнеса - Repost.uz",
+      "en": "School 21 исполнилось три года: 250 выпускников, 46 стартап-проектов и новая лаборатория для бизнеса - Repost.uz"
+    },
+    "b": {
+      "ru": "School 21 исполнилось три года: 250 выпускников, 46 стартап-проектов и новая лаборатория для бизнеса Repost.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdGtyYTlKRHYyclV5Y3NLZ19HU04zNWNnNzJHTFNYS3NxWGtHRUlaY2lLLTg0WW5kVjlHMGIxbl9kVkZ1Qk1ueWQzMDRXVmI4MjU2MmlpT3I4WDBwLXlPYVpoZjE?oc=5",
+      "uz": "School 21 исполнилось три года: 250 выпускников, 46 стартап-проектов и новая лаборатория для бизнеса Repost.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdGtyYTlKRHYyclV5Y3NLZ19HU04zNWNnNzJHTFNYS3NxWGtHRUlaY2lLLTg0WW5kVjlHMGIxbl9kVkZ1Qk1ueWQzMDRXVmI4MjU2MmlpT3I4WDBwLXlPYVpoZjE?oc=5",
+      "en": "School 21 исполнилось три года: 250 выпускников, 46 стартап-проектов и новая лаборатория для бизнеса Repost.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdGtyYTlKRHYyclV5Y3NLZ19HU04zNWNnNzJHTFNYS3NxWGtHRUlaY2lLLTg0WW5kVjlHMGIxbl9kVkZ1Qk1ueWQzMDRXVmI4MjU2MmlpT3I4WDBwLXlPYVpoZjE?oc=5"
+    }
+  },
+  {
+    "badge": "🤖 AI",
+    "t": {
+      "ru": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg",
+      "uz": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg",
+      "en": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan - open.kg"
+    },
+    "b": {
+      "ru": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5",
+      "uz": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5",
+      "en": "Zhumakanov: The Longest Ski Trail in Central Asia is Located in Kyrgyzstan open.kg. Подробнее: https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXhmUGZXdk84aUx6OWtjQms0ZXc2V3hubk5wVkxCSVJXaEswbUdlWXBab0E1LXdudmtpRE14U2VWR01mTUVFRWtRUXdMU1JtRS1MQ29qZktsbXBCU0s2dEprMWZTVTN5V2FrelBQU2RrOVVpZG8zTkNkUV9rQmNjWnJuaW9uT004aVlVUzJyeXg2YVZGUVpHb3ZBR0VKQUxwc3ducVNFU1NyUkg5bE84ck5TazdNbkk?oc=5"
+    }
+  },
+  {
+    "badge": "💼 Карьера",
+    "t": {
+      "ru": "11 женщин из Узбекистана, которые строят карьеру в международных tech-компаниях - the-tech.media",
+      "uz": "11 женщин из Узбекистана, которые строят карьеру в международных tech-компаниях - the-tech.media",
+      "en": "11 женщин из Узбекистана, которые строят карьеру в международных tech-компаниях - the-tech.media"
+    },
+    "b": {
+      "ru": "11 женщин из Узбекистана, которые строят карьеру в международных tech-компаниях the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3Ffa01GR29VN004b0FnY3I0RUJUVkhITjFPRnRNRk9yTnhvRTNOcDlvZnZYRG84NlFFWFhnSjJHWkpXYkFMNUtDbHR3QklFT3B5M3ZOXzVaeEJ2NkllM2l4NkhxMTlHc2YzRldGeE9tMFk4TnlSYkJydHBNRjJEd2hFb0xZSkZNWW96WS1idlhybUw5U1l4YXdQTGFXa1IyaEdPT2h5OGdibFdYaVVRN0Q5M2xTdw?oc=5",
+      "uz": "11 женщин из Узбекистана, которые строят карьеру в международных tech-компаниях the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3Ffa01GR29VN004b0FnY3I0RUJUVkhITjFPRnRNRk9yTnhvRTNOcDlvZnZYRG84NlFFWFhnSjJHWkpXYkFMNUtDbHR3QklFT3B5M3ZOXzVaeEJ2NkllM2l4NkhxMTlHc2YzRldGeE9tMFk4TnlSYkJydHBNRjJEd2hFb0xZSkZNWW96WS1idlhybUw5U1l4YXdQTGFXa1IyaEdPT2h5OGdibFdYaVVRN0Q5M2xTdw?oc=5",
+      "en": "11 женщин из Узбекистана, которые строят карьеру в международных tech-компаниях the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3Ffa01GR29VN004b0FnY3I0RUJUVkhITjFPRnRNRk9yTnhvRTNOcDlvZnZYRG84NlFFWFhnSjJHWkpXYkFMNUtDbHR3QklFT3B5M3ZOXzVaeEJ2NkllM2l4NkhxMTlHc2YzRldGeE9tMFk4TnlSYkJydHBNRjJEd2hFb0xZSkZNWW96WS1idlhybUw5U1l4YXdQTGFXa1IyaEdPT2h5OGdibFdYaVVRN0Q5M2xTdw?oc=5"
     }
   },
   {
@@ -49,45 +88,6 @@
       "ru": "4 стартапа из Узбекистана прошли в Y Combinator the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkJrSG1fOVZKak54aWlYT1N6NjJ0RVNoR3RpelpoY2t5NXhoOHExcFJLYldrUVZ6SUNEc1FFZThlemRVYlVVT1V0QktlRVd3MHM2QWoxUWtJU1Fud1pJU1RESXRYR3JvN2t5d1ExOVRERXZmZTlGb0FJcFZEUERFdnpR?oc=5",
       "uz": "4 стартапа из Узбекистана прошли в Y Combinator the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkJrSG1fOVZKak54aWlYT1N6NjJ0RVNoR3RpelpoY2t5NXhoOHExcFJLYldrUVZ6SUNEc1FFZThlemRVYlVVT1V0QktlRVd3MHM2QWoxUWtJU1Fud1pJU1RESXRYR3JvN2t5d1ExOVRERXZmZTlGb0FJcFZEUERFdnpR?oc=5",
       "en": "4 стартапа из Узбекистана прошли в Y Combinator the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkJrSG1fOVZKak54aWlYT1N6NjJ0RVNoR3RpelpoY2t5NXhoOHExcFJLYldrUVZ6SUNEc1FFZThlemRVYlVVT1V0QktlRVd3MHM2QWoxUWtJU1Fud1pJU1RESXRYR3JvN2t5d1ExOVRERXZmZTlGb0FJcFZEUERFdnpR?oc=5"
-    }
-  },
-  {
-    "badge": "🤖 AI",
-    "t": {
-      "ru": "Стартапы IT Park Ventures получат доступ к инструментам NVIDIA и Notion AI - the-tech.media",
-      "uz": "Стартапы IT Park Ventures получат доступ к инструментам NVIDIA и Notion AI - the-tech.media",
-      "en": "Стартапы IT Park Ventures получат доступ к инструментам NVIDIA и Notion AI - the-tech.media"
-    },
-    "b": {
-      "ru": "Стартапы IT Park Ventures получат доступ к инструментам NVIDIA и Notion AI the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1BESXkzLWNKVXprVDNHMGx4dzhmeU1NbW9LWjBPNTEtc003VXU2V3ZZdXpCVHlHYkl2QU5RWUZsZER1TTJZVF82UnNMa29rX3UxQVNaVzNmb21fRlRtQW03UUlBejBkZFROV3lzbXA1aTRuQWRBRVNKUm9JdXVORVVpS1ZuMERoTjE3bTFEbWt1U2tDU0huSk5QZkIzWUlGT1MyV3FGY24?oc=5",
-      "uz": "Стартапы IT Park Ventures получат доступ к инструментам NVIDIA и Notion AI the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1BESXkzLWNKVXprVDNHMGx4dzhmeU1NbW9LWjBPNTEtc003VXU2V3ZZdXpCVHlHYkl2QU5RWUZsZER1TTJZVF82UnNMa29rX3UxQVNaVzNmb21fRlRtQW03UUlBejBkZFROV3lzbXA1aTRuQWRBRVNKUm9JdXVORVVpS1ZuMERoTjE3bTFEbWt1U2tDU0huSk5QZkIzWUlGT1MyV3FGY24?oc=5",
-      "en": "Стартапы IT Park Ventures получат доступ к инструментам NVIDIA и Notion AI the-tech.media. Подробнее: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1BESXkzLWNKVXprVDNHMGx4dzhmeU1NbW9LWjBPNTEtc003VXU2V3ZZdXpCVHlHYkl2QU5RWUZsZER1TTJZVF82UnNMa29rX3UxQVNaVzNmb21fRlRtQW03UUlBejBkZFROV3lzbXA1aTRuQWRBRVNKUm9JdXVORVVpS1ZuMERoTjE3bTFEbWt1U2tDU0huSk5QZkIzWUlGT1MyV3FGY24?oc=5"
-    }
-  },
-  {
-    "badge": "📰 Новости",
-    "t": {
-      "ru": "IT Community Roadshow в Бухаре - Spot.uz",
-      "uz": "IT Community Roadshow в Бухаре - Spot.uz",
-      "en": "IT Community Roadshow в Бухаре - Spot.uz"
-    },
-    "b": {
-      "ru": "IT Community Roadshow в Бухаре Spot.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENmRfZVZGMjh4TWxlR2VJdXBudGhrdUdOXzFfdnczT0RId2J5RDhnb3Vzd09qRnotSE9hN0wwT1otcDJMdmJraGppTHdtS2NtU2VhWnBadzlMZmI0TC1hTGd6RkE?oc=5",
-      "uz": "IT Community Roadshow в Бухаре Spot.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENmRfZVZGMjh4TWxlR2VJdXBudGhrdUdOXzFfdnczT0RId2J5RDhnb3Vzd09qRnotSE9hN0wwT1otcDJMdmJraGppTHdtS2NtU2VhWnBadzlMZmI0TC1hTGd6RkE?oc=5",
-      "en": "IT Community Roadshow в Бухаре Spot.uz. Подробнее: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ENmRfZVZGMjh4TWxlR2VJdXBudGhrdUdOXzFfdnczT0RId2J5RDhnb3Vzd09qRnotSE9hN0wwT1otcDJMdmJraGppTHdtS2NtU2VhWnBadzlMZmI0TC1hTGd6RkE?oc=5"
-    }
-  },
-  {
-    "badge": "🤖 AI",
-    "t": {
-      "ru": "Разработчик Claude опередил OpenAI по объёму уплаты налогов в Узбекистане - Газета.uz",
-      "uz": "Разработчик Claude опередил OpenAI по объёму уплаты налогов в Узбекистане - Газета.uz",
-      "en": "Разработчик Claude опередил OpenAI по объёму уплаты налогов в Узбекистане - Газета.uz"
-    },
-    "b": {
-      "ru": "Разработчик Claude опередил OpenAI по объёму уплаты налогов в Узбекистане Газета.uz. Подробнее: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVThLV2ktR2ZjQVhNVWRfcVFIMHBhRy1OY2xXZUFuUVVEand1WTdRTXZ2S1dVUmNPOHI3UW1paXZJV0ZDclp2RXJDRVoxaXZoX2FpUA?oc=5",
-      "uz": "Разработчик Claude опередил OpenAI по объёму уплаты налогов в Узбекистане Газета.uz. Подробнее: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVThLV2ktR2ZjQVhNVWRfcVFIMHBhRy1OY2xXZUFuUVVEand1WTdRTXZ2S1dVUmNPOHI3UW1paXZJV0ZDclp2RXJDRVoxaXZoX2FpUA?oc=5",
-      "en": "Разработчик Claude опередил OpenAI по объёму уплаты налогов в Узбекистане Газета.uz. Подробнее: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVThLV2ktR2ZjQVhNVWRfcVFIMHBhRy1OY2xXZUFuUVVEand1WTdRTXZ2S1dVUmNPOHI3UW1paXZJV0ZDclp2RXJDRVoxaXZoX2FpUA?oc=5"
     }
   }
 ]
